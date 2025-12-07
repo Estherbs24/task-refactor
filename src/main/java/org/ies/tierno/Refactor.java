@@ -43,10 +43,10 @@ public class Refactor {
     private static void extracted(Scanner scanner) {
         int n1;
         do {
-                System.out.print("Introduce un entero positivo: ");
-                n1 = scanner.nextInt();
-                scanner.nextLine();
-            } while (n1 <= 0);
+            System.out.print("Introduce un entero positivo: ");
+            n1 = scanner.nextInt();
+            scanner.nextLine();
+        } while (n1 <= 0);
 
         int sum = 0;
         for (int i = 1; i <= n1; i++) {
